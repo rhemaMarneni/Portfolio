@@ -94,7 +94,8 @@
       loop: true,
       typeSpeed: 100,
       backSpeed: 50,
-      backDelay: 2000
+      backDelay: 2000,
+      fadeOut: false,
     });
   }
 
@@ -229,7 +230,7 @@ musicExp.innerHTML = currentYear - 2009;
 // document.getElementById("show-more-btn").addEventListener("click", function(event) {
 //   event.preventDefault(); // Prevent the default action of the anchor tag
 //   var hiddenContent = document.querySelector(".hidden-content");
-  
+
 //   if (hiddenContent.style.display === "none") {
 //       hiddenContent.style.display = "flex"; // Show the hidden content
 //       this.textContent = "Show less"; // Change button text to "Show less"
