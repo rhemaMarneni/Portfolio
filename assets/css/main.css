@@ -732,48 +732,111 @@ section,
 # Skills Section
 --------------------------------------------------------------*/
 
-.skills{
+#skills {
+  min-height: 100vh;
   display: flex;
+  flex-direction: column;
+}
+
+.skills-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
   justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  margin: 0.7rem 0.7rem;
-  padding-right: 5px;
-  padding-left: 5px;
-  padding-bottom: 5px;
+  padding-bottom: 40px;
 }
 
-.tech-skills li{
-  font-size: 18px;
+.skills-grid {
+  display: grid;
+  grid-auto-rows: 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
 }
 
-.skills-container{
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  flex-direction: column;
-  padding: 20px;
+.skill-card {
+  background-color: #fff;
+  color: #193b56;
+  border: 1px solid #dce8ef;
+  border-radius: 8px;
+  padding: 28px;
+  transition: transform 0.3s ease,
+              background-color 0.3s ease,
+              color 0.3s ease,
+              border-color 0.3s ease;
 }
 
-.skills-container .row{
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  flex-direction: column;
+.skill-card i {
+  font-size: 28px;
+  color: inherit;
+  margin-bottom: 20px;
 }
 
-@media only screen and (max-width: 768px) {
-  /* For mobile phones: */
-    .skills-container {
-    width: 100%;
-    margin: 0 0.5rem;
+.skill-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: inherit;
+  margin-bottom: 15px;
+}
+
+.skill-card p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: inherit;
+  margin: 0;
+}
+
+/* Hover effect for devices supporting hover */
+@media (hover: hover) and (pointer: fine) {
+  .skill-card:hover {
+    transform: scale(1.035);
+    background-color: #193b56;
+    color: #fff;
+    border-color: #fff;
+  }
+}
+
+/* Tablets and smaller desktops */
+@media (max-width: 1199px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 767px) {
+  .skills-grid {
+    grid-auto-rows: auto;
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
-  .tech-skills li{
-    width: 90%;
+  .skill-card {
+    padding: 22px;
+  }
+
+  .skill-card h3 {
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+  }
+
+  .skill-card p {
+    font-size: 15px;
   }
 }
 
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .skill-card {
+    transition: none;
+  }
+
+  .skill-card:hover {
+    transform: none;
+  }
+}
 
 /*--------------------------------------------------------------
 # Resume Section
