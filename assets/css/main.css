@@ -705,11 +705,6 @@ section,
   margin-bottom: 8px;
 }
 
-.about-metric span {
-  font-size: 15px;
-  color: #64748b;
-}
-
 @media (max-width: 768px) {
   .about-heading {
     font-size: 28px;

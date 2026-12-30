@@ -49,6 +49,48 @@
   }
 
   /**
+   * About me stats (inspired by my own pen -> https://codepen.io/rivendell/pen/wvOPLbB)
+   */
+  const counters = document.querySelectorAll(".about-metric .counter");
+
+  const animateCounters = () => {
+    counters.forEach((counter) => {
+      const target = Number(counter.dataset.target);
+      const start = Number(counter.dataset.start || 0);
+      const suffix = counter.dataset.suffix || "";
+      const duration = 1500;
+      const startTime = performance.now();
+
+      const updateCounter = (currentTime) => {
+        const progress = Math.min(
+          (currentTime - startTime) / duration, 1
+        );
+
+        const count = Math.floor(start + (target - start) * progress);
+
+        counter.textContent = count.toLocaleString("en-US") + suffix;
+
+        if (progress < 1) {
+          requestAnimationFrame(updateCounter);
+        }
+      };
+
+      requestAnimationFrame(updateCounter);
+    });
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting) {
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        animateCounters();
+      }
+      observer.disconnect();
+    }
+  }, { threshold: 0.3 });
+
+  observer.observe(document.querySelector(".about-metrics"));
+
+  /**
    * Scroll top button
    */
   let scrollTop = document.querySelector('.scroll-top');
