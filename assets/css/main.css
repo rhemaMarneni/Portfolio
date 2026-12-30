@@ -1063,13 +1063,62 @@ section,
 # Interests Section
 --------------------------------------------------------------*/
 
-.interests-text{
-  margin: 2rem;
+#interests {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 60px;
 }
-/*
-#interests{
-padding: 0;
-} */
+
+.interests-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-content: center;
+  gap: 40px;
+  padding-top: 20px;
+}
+
+.interest-item i {
+  font-size: 30px;
+  color: #193b56;
+  margin-bottom: 20px;
+}
+
+.interest-item h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #193b56;
+  margin-bottom: 16px;
+}
+
+.interest-item p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #52677a;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  #interests {
+    min-height: auto;
+    padding-bottom: 50px;
+  }
+  .interests-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .interest-item h3 {
+    font-size: 23px;
+  }
+
+  #interests {
+    padding-bottom: 50px;
+  }
+}
 
 /*--------------------------------------------------------------
 # Contact Section
