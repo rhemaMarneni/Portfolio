@@ -1,0 +1,251 @@
+[
+    {
+        "title": "MailCraft AI",
+        "category": "ai",
+        "technologies": [
+            "Python",
+            "OpenAI Agents SDK",
+            "Gradio",
+            "Pydantic",
+            "Mailgun"
+        ],
+        "description": "Multi-agent email automation with structured outputs, guardrails and human approval.",
+        "image": "mailcraft.png",
+        "url": "https://github.com/rhemaMarneni/MailCraft-AI-Email-Automation-System",
+        "featured": true
+    },
+    {
+        "title": "PageSageXpert",
+        "category": "data",
+        "technologies": [
+            "Python",
+            "Apache Spark",
+            "Django",
+            "JavaScript"
+        ],
+        "description": "Distributed search and recommendation engine computing PageRank across 5.3 million Wikipedia pages, with AI-powered summarization.",
+        "image": "pagesagexpert.png",
+        "url": "https://github.com/rhemaMarneni/PageSageXpert",
+        "award": "Outstanding Project Award | Rutgers CS",
+        "featured": true
+    },
+    {
+        "title": "DesignToCode",
+        "category": "tools",
+        "technologies": [
+            "TypeScript",
+            "Node.js",
+            "Figma REST API"
+        ],
+        "description": "Developer tool that converts Figma designs into semantic HTML and CSS by processing structured design data.",
+        "image": "figmaConverter.png",
+        "url": "https://github.com/rhemaMarneni/Figma_to_HTML_CSS_Converter",
+        "featured": true
+    },
+    {
+        "title": "Domain Shopping Cart",
+        "category": "web",
+        "technologies": [
+            "React",
+            "Next.js",
+            "TypeScript",
+            "Chakra UI",
+            "Vercel"
+        ],
+        "description": "Responsive domain shopping experience with availability checks, input validation and dynamic cart management.",
+        "image": "shopping cart.png",
+        "url": "https://web-domains-shopping-cart.vercel.app/",
+        "linkText": "Live demo",
+        "featured": true
+    },
+    {
+        "title": "MyBookPal",
+        "category": "web",
+        "technologies": [
+            "JavaScript",
+            "Node.js",
+            "Express",
+            "MySQL"
+        ],
+        "description": "Full-stack e-commerce bookstore supporting purchases, borrowing, auctions and role-based inventory management.",
+        "image": "mybookpal.png",
+        "url": "https://github.com/rhemaMarneni/MyBookPal-An-Online-Bookstore/",
+        "featured": true
+    },
+    {
+        "title": "My Digital Twin",
+        "category": "ai",
+        "technologies": [
+            "Python",
+            "OpenAI",
+            "Gradio",
+            "Pushover"
+        ],
+        "description": "Conversational AI agent representing my professional persona, with custom tools, real-time notifications and evaluator-optimizer workflows.",
+        "image": "careerConversationBot.png",
+        "url": "https://huggingface.co/spaces/wonderJess/Rhemas_Digital_Self",
+        "linkText": "Live demo",
+        "featured": true
+    },
+    {
+        "title": "Galactic Journal",
+        "category": "web",
+        "technologies": [
+            "Node.js",
+            "Express",
+            "PostgreSQL",
+            "HTML/SCSS"
+        ],
+        "description": "Multi-user blogging platform with CRUD functionality, session management and local and Google OAuth authentication.",
+        "image": "Galactic Journal.png",
+        "url": "https://github.com/rhemaMarneni/Galactic-Journal-Blog-Application-",
+        "featured": false
+    },
+    {
+        "title": "CSV to SQLite Processing Pipeline",
+        "category": "data",
+        "technologies": [
+            "TypeScript",
+            "Node.js",
+            "Streams",
+            "Knex",
+            "SQLite"
+        ],
+        "description": "Data processing pipeline that downloads compressed datasets, extracts and parses CSV files, and loads records into SQLite.",
+        "image": "processing pipeline.png",
+        "url": "https://github.com/rhemaMarneni/CSV-to-SQLite-Processing-Pipeline",
+        "featured": false
+    },
+    {
+        "title": "HTML to JSON Scraper",
+        "category": "tools",
+        "technologies": [
+            "TypeScript",
+            "Node.js",
+            "Crawlee",
+            "Cheerio"
+        ],
+        "description": "Web scraping tool that extracts structured company information from public Y Combinator company pages into JSON.",
+        "image": "scrapingHTMLtoJSON.png",
+        "url": "https://github.com/rhemaMarneni/Scraping-Web-Pages-HTML-to-JSON",
+        "featured": false
+    },
+    {
+        "title": "UThreads",
+        "category": "systems",
+        "technologies": [
+            "C"
+        ],
+        "description": "User-defined threading library with mutex synchronization and Round Robin, Preemptive SJF and Multilevel Feedback Queue scheduling.",
+        "image": "uthread.jpg",
+        "url": "https://github.com/rhemaMarneni/UThreads-User-defined-Thread-Library-in-C",
+        "featured": false
+    },
+    {
+        "title": "UMalloc",
+        "category": "systems",
+        "technologies": [
+            "C"
+        ],
+        "description": "Custom dynamic memory allocation library implementing malloc and free using first-fit allocation and doubly linked lists.",
+        "image": "umalloc.jpg",
+        "url": "https://github.com/rhemaMarneni/UMalloc-User-defined-malloc-implementation-in-C",
+        "featured": false
+    },
+    {
+        "title": "Tradewave",
+        "category": "data",
+        "technologies": [
+            "Python",
+            "TensorFlow",
+            "Scikit-learn",
+            "yfinance"
+        ],
+        "description": "Stock price forecasting using CNN-LSTM and AR-LSTM models, incorporating social media sentiment into time-series predictions.",
+        "image": "tradewave.png",
+        "url": "https://docs.google.com/document/d/1y2EdPxiPHUZvVpQWCEYLqnsFRXgXltLreHI4zg0RinE/edit?usp=sharing",
+        "linkText": "View report",
+        "featured": false
+    },
+    {
+        "title": "News Article Classification",
+        "category": "data",
+        "technologies": [
+            "Python",
+            "Pandas",
+            "Scikit-learn",
+            "Flask",
+            "Heroku"
+        ],
+        "description": "NLP-powered application that classifies news articles into five domains and retrieves relevant headlines, achieving 85% classification accuracy.",
+        "image": "classification.png",
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "ElectriXchange",
+        "category": "web",
+        "technologies": [
+            "Java",
+            "JDBC",
+            "HTML/JSP",
+            "MySQL"
+        ],
+        "description": "Electronics auction platform supporting manual and automatic bidding, with separate workflows for administrators, representatives and customers.",
+        "image": "electrixchange.jpg",
+        "url": "https://github.com/rhemaMarneni/ElectriXchange-Online-Auction-Website",
+        "featured": false
+    },
+    {
+        "title": "News Website",
+        "category": "web",
+        "technologies": [
+            "Node.js",
+            "Express",
+            "HTML/SCSS",
+            "NewsAPI"
+        ],
+        "description": "Dynamic news application integrating external APIs to retrieve daily headlines across multiple categories.",
+        "image": "news_website.png",
+        "url": "https://github.com/rhemaMarneni/News-Website",
+        "featured": false
+    },
+    {
+        "title": "Social Media Mood Tracker",
+        "category": "design",
+        "technologies": [
+            "Figma",
+            "HCI Research"
+        ],
+        "description": "Research-informed interactive prototype exploring the relationship between social media usage and emotional well-being.",
+        "image": "moodtracker.png",
+        "url": "https://www.figma.com/proto/tLoN3Ru9A0NROmoMM9W8o6/SM-Mood-Tracker-Prototype?node-id=2-2&starting-point-node-id=13%3A1388&scaling=scale-down",
+        "linkText": "View prototype",
+        "featured": false
+    },
+    {
+        "title": "Social Network Analysis",
+        "category": "data",
+        "technologies": [
+            "Gephi",
+            "Graph Algorithms"
+        ],
+        "description": "Graph-based analysis of Twitter users exploring mental health-related social network patterns through modularity and centrality measures.",
+        "image": "snaAnalysis.jpg",
+        "url": "https://github.com/rhemaMarneni/Visualization-and-Analysis-of-Depressed-Users-using-Social-Network-Analysis-Tool/",
+        "featured": false
+    },
+    {
+        "title": "Momentum Methods & Descent Directions",
+        "category": "data",
+        "technologies": [
+            "Python",
+            "NumPy",
+            "Matplotlib"
+        ],
+        "description": "Comparative study of gradient descent optimization techniques with and without momentum for convex functions.",
+        "image": "optimization.jpg",
+        "url": "https://github.com/rhemaMarneni/Optimization-Momentum-Methods-and-Descent-Directions",
+        "featured": false
+    }
+]
